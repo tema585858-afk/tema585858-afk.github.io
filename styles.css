@@ -39,6 +39,7 @@ h2{font-size:clamp(30px,3.4vw,52px);line-height:1.1;letter-spacing:-.04em;font-w
 .cards .card-info{padding:18px 0 0;border-top:1px solid var(--line);margin-top:14px}
 .cards .card h3{font-size:30px;letter-spacing:-.03em;margin:0 0 6px;font-weight:500;overflow-wrap:anywhere}
 .card-info>span{display:block;font-size:14px;color:var(--muted)}
+.card-role{display:block;color:var(--text)!important;font-size:15px!important;font-weight:700;margin:4px 0 8px}
 .card-info .release{margin-top:4px}
 .card-rating{margin-top:6px;color:var(--accent)!important;font-weight:600}
 .about{display:grid;grid-template-columns:1fr 1fr;gap:8%;border-top:1px solid var(--line)}
